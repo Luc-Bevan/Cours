@@ -11,24 +11,12 @@
             "id": "2469d791e544816e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "Tableau Ressources.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "file": "2026-2027/R1/R1.04/Cours/TD1 (azzouni soumaya).md"
               },
-              "icon": "lucide-file",
-              "title": "Tableau Ressources"
+              "icon": "excalidraw-icon",
+              "title": "TD1 (azzouni soumaya)"
             }
           }
         ]
@@ -148,7 +136,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tableau Ressources.md",
+                "file": "2026-2027/R1/R1.04/Cours/TD1 (azzouni soumaya).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -245,6 +233,7 @@
   },
   "active": "2469d791e544816e",
   "lastOpenFiles": [
+    "Tableau Ressources.md",
     "README.md",
     "Pasted image 20261124084159.png",
     "2026-2027/R1/R1.10/Cours/19-10-2026.md",
@@ -268,7 +257,6 @@
     "2026-2027/R1/R1.15/Cours/TP1.md",
     "2026-2027/R1/R1.15/Cours/TD3 Fiche individuelle à compléter.md",
     "2026-2027/R1/R1.15/Cours/TD3.md",
-    "Tableau Ressources.md",
     "2026-2027/R1/R1.02/R1.02.md",
     "2026-2027/R1/R1.06/Cours/CM1 (Christophe Heyraud).md",
     "2026-2027/R1/R1.12/Cours/R1.12 (Nabih Nejjar).md",
