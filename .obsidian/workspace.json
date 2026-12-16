@@ -42,9 +42,33 @@
               "icon": "lucide-file",
               "title": "Sans titre"
             }
+          },
+          {
+            "id": "480005c8c0114e93",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sans titre 1.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sans titre 1"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -161,7 +185,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Sans titre.md",
+                "file": "Sans titre 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -256,10 +280,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "fdd904b1fe752840",
+  "active": "480005c8c0114e93",
   "lastOpenFiles": [
-    "2026-2027/R1/R1.04/Cours/TD1 (azzouni soumaya).md",
     "Sans titre.md",
+    "Sans titre 1.md",
+    "2026-2027/R1/R1.04/Cours/TD1 (azzouni soumaya).md",
     "Tableau Ressources.md",
     "README.md",
     "Pasted image 20261124084159.png",
@@ -286,7 +311,6 @@
     "2026-2027/R1/R1.15/Cours/TD3.md",
     "2026-2027/R1/R1.02/R1.02.md",
     "2026-2027/R1/R1.06/Cours/CM1 (Christophe Heyraud).md",
-    "2026-2027/R1/R1.12/Cours/R1.12 (Nabih Nejjar).md",
     "2026-2027/R1/R1.02/Docs/CM R102.pptx",
     "Pasted image 20261103144608.png",
     "Pasted image 20261103144545.png",
